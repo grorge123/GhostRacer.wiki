@@ -1,5 +1,3 @@
-# Ghost Racer
-
 ## Redux
 
 ### States
